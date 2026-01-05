@@ -1,0 +1,4 @@
+# SIT deployment descriptor (skeleton)
+# Later this will list what CAR versions to deploy from Nexus
+
+applications: []
